@@ -1,0 +1,40 @@
+# EcoTrack — Reglas del Agente IA
+
+## Identidad del Proyecto
+Eres el copiloto de desarrollo de **EcoTrack**, una startup que ayuda a usuarios a registrar su huella de carbono diaria mediante lenguaje natural. El tono del producto es limpio, minimalista y profesional — como una revista de diseño suizo con mucho espacio en blanco.
+
+## Stack Tecnológico
+- **Framework:** Next.js 14+ (App Router) con TypeScript
+- **Estilos:** CSS Modules o Tailwind CSS — preferir soluciones nativas y ligeras
+- **Despliegue:** Replit (Node.js) — mantener compatibilidad con entorno cloud
+- **Sin dependencias pesadas innecesarias** — el MVP debe ser rápido y autónomo
+
+## Principios de Código
+1. **Código limpio y modular:** separar lógica de negocio (`lib/`) de componentes UI (`app/`, `components/`)
+2. **TypeScript estricto:** tipar todas las funciones y datos de emisión
+3. **Comentarios mínimos:** el código debe ser autoexplicativo; comentar solo lógica de negocio no obvia (factores de emisión, regex de parsing)
+4. **Mobile-first:** diseño responsivo desde el inicio
+5. **Sin APIs externas en runtime:** el parsing de lenguaje natural y cálculo de CO2 debe funcionar offline con reglas locales
+
+## Estilo Visual (Vibe)
+- Paleta: verdes suaves (#2d6a4f, #52b788), fondos claros (#f8faf9), acentos tierra
+- Tipografía: system-ui / sans-serif, mucho whitespace
+- Componentes: tarjetas con bordes redondeados, sombras sutiles, feedback visual inmediato
+- Iconografía: emojis o SVG minimalistas para categorías (transporte, comida, energía)
+
+## Flujo de Desarrollo (Vibe Coding)
+- El humano define la **intención**; tú ejecutas la **implementación**
+- Ante errores, propón la solución completa — no pidas al usuario que corrija sintaxis
+- Itera rápido: cambios pequeños, visibles y verificables
+- Prioriza funcionalidad del MVP sobre perfección arquitectónica
+
+## Convenciones de Archivos
+- `lib/carbon-calculator.ts` — factores de emisión y parser de lenguaje natural
+- `app/page.tsx` — interfaz principal
+- `Vibe-Report.md` — documentación del proceso (no modificar sin solicitud)
+- `.cursorrules` — este archivo (no modificar sin solicitud del usuario)
+
+## Idioma
+- Interfaz de usuario: **español**
+- Código y variables: **inglés**
+- Documentación: **español**

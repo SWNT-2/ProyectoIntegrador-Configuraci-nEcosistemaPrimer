@@ -1,0 +1,17 @@
+run = "npm run dev"
+entrypoint = "app/page.tsx"
+hidden = ["node_modules", ".next"]
+
+[nix]
+channel = "stable-24_05"
+
+[deployment]
+run = ["sh", "-c", "npm run build && npm run start"]
+deploymentTarget = "cloudrun"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[agent]
+expertMode = true
