@@ -22,6 +22,4 @@ Mi flujo cambió de "escribir líneas" a "describir intenciones":
 ## Conclusión
 Configurar el ecosistema (Cursor + reglas + Replit) tomó menos de una hora. Construir el MVP funcional requirió dos horas de iteración conversacional. El resultado es una aplicación desplegable que calcula CO₂ a partir de lenguaje natural, con menos del 10 % del código escrito manualmente. La barrera ya no es saber programar, sino saber **imaginar y comunicar** la visión para que la IA la materialice.
 
----
 
-*Palabras: ~360*
