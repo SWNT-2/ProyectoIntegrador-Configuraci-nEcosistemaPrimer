@@ -28,7 +28,7 @@ Salida:   7.18 kg de CO₂
 | 1 | Código fuente funcional | Este repositorio |
 | 2 | Archivo `.cursorrules` | [`.cursorrules`](./.cursorrules) |
 | 3 | Documento "Vibe Report" | [`Vibe-Report.md`](./Vibe-Report.md) |
-| 4 | Captura de Cursor + Replit | ![Entorno Vibe Coding](./docs/screenshots/entorno.png) |
+| 4 | Captura de Cursor + Replit | ![Entorno Vibe Coding](./docs/screenshots/image.png) |
 
 ---
 
@@ -171,8 +171,12 @@ La app detecta palabras clave en español y calcula emisiones estimadas:
 Para completar la entrega, tomar 3 capturas y guardarlas en `docs/screenshots/`:
 
 1. **cursor-screenshot.png** — Cursor abierto con el proyecto y el chat del agente visible
+- ![alt text](docs/screenshots/image.png)
 2. **replit-screenshot.png** — Replit con la app corriendo
+- ![alt text](docs/screenshots/image-1.png)
+- link: https://proyecto-integrador-configuraci-n-ecosistema-pr--tomasramirez19.replit.app
 3. **app-screenshot.png** — La app en el navegador mostrando un cálculo
+- ![alt text](docs/screenshots/image-2.png)
 
 ---
 
