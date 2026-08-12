@@ -28,7 +28,7 @@ Salida:   7.18 kg de CO₂
 | 1 | Código fuente funcional | Este repositorio |
 | 2 | Archivo `.cursorrules` | [`.cursorrules`](./.cursorrules) |
 | 3 | Documento "Vibe Report" | [`Vibe-Report.md`](./Vibe-Report.md) |
-| 4 | Captura de Cursor + Replit | Carpeta [`docs/screenshots/`](./docs/screenshots/) |
+| 4 | Captura de Cursor + Replit | ![Entorno Vibe Coding](./docs/screenshots/entorno.png) |
 
 ---
 
