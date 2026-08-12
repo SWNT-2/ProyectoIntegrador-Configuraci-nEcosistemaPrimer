@@ -171,6 +171,7 @@ La app detecta palabras clave en español y calcula emisiones estimadas:
 Para completar la entrega, tomar 3 capturas y guardarlas en `docs/screenshots/`:
 
 1. **cursor-screenshot.png** — Cursor abierto con el proyecto y el chat del agente visible
+- ![alt text](docs/screenshots/image-3.png)
 - ![alt text](docs/screenshots/image.png)
 2. **replit-screenshot.png** — Replit con la app corriendo
 - ![alt text](docs/screenshots/image-1.png)
